@@ -1,0 +1,11 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Streamlit/IDE configs
+.streamlit/config.toml
+.ipynb_checkpoints/
+.gemini/
+.vscode/
